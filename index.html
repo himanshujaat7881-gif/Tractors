@@ -20,27 +20,67 @@
         }
 
         /* Header & Navigation */
-        header {
-            background-color: #D32F2F; /* सोनालिका का लाल रंग */
-            color: white;
-            padding: 15px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 1.5em;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
-            font-weight: bold;
-        }
-        nav a:hover {
-            text-decoration: underline;
-        }
+       /* Base styling */
+/* Header layout */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2e7d32;
+    color: white;
+    padding: 10px 20px;
+    position: relative;
+}
+
+/* Desktop menu (one line) */
+#nav-menu {
+    display: flex;
+    gap: 20px;
+}
+
+#nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hamburger button */
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* 📱 Mobile view */
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    #nav-menu {
+        display: none;              /* hidden initially */
+        flex-direction: column;     /* 👈 list view */
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #2e7d32;
+        width: 200px;
+        padding: 10px;
+    }
+
+    #nav-menu a {
+        padding: 10px;
+        border-bottom: 1px solid white;
+    }
+
+    #nav-menu.show {
+        display: flex;  /* 👈 show when clicked */
+    }
+}    
 
         /* Hero Section (आकर्षक बैनर) */
         #hero {
@@ -191,14 +231,20 @@
     
 </style>
     <header>
-        <h1>🚜 SHREE VEER TEJA JI MOTORS</h1>
-        <nav>
+    <h1>🚜 SHREE VEER TEJA JI MOTORS</h1>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav id="nav-menu">
+       
             <a href="#products">Tractors</a>
             <a href="#calculator">EMI कैलकुलेटर</a>
-            <a href="#contact">संपर्क</a>
-            <a href="#All Models">सभी मॉडल</a>
-        </nav>
-    </header>
+            <a href="#contact-location">संपर्क</a>
+            <a href="#products">सभी मॉडल</a>
+        </li>
+    </nav>
+</header>
+
 
     <section id="hero">
         <h2>शक्ति, विश्वास और आपके खेत का साथी।</h2>
@@ -290,7 +336,7 @@
     <form id="emiForm" style="display: flex; flex-direction: column; gap: 15px;">
         <div style="display: flex; flex-direction: column;">
             <label for="principal" style="font-weight: bold; margin-bottom: 5px;">ऋण राशि (Loan Amount ₹):</label>
-            <input type="number" id="principal" value="500000" required style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem;">
+            <input type="number" id="principal" value="0" required style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem;">
         </div>
 
         <div style="display: flex; gap: 10px;">
@@ -387,7 +433,7 @@
             <div style="display: flex; gap: 15px; flex-wrap: wrap;">
                 <!-- WhatsApp Link Fixed -->
                 <a href="https://wa.me/9828525893" target="_blank" style="background: #25D366; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; display: flex; align-items: center; gap: 10px;">
-                    <img src="" width="20" alt="WA"> WhatsApp पर बात करें
+                    <img src="waimage.jpg" width="20" alt="WA"> WhatsApp पर बात करें
                 </a>
                 <a href="tel:9829691452" style="background: #d71920; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold;">📞 अभी कॉल करें</a>
             </div>
@@ -396,8 +442,9 @@
         <!-- Right Side: Interactive Google Map -->
         <div style="flex: 1.2; min-width: 320px; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.15); border: 1px solid #ddd;">
             <!-- Map src fixed with the Shahpura/Neem Ka Thana location provided by you -->
+            
             <iframe 
-                src="" 
+                src="https://www.google.com/maps?q=neemkathana&output=embed" 
                 width="100%" 
                 height="500" 
                 style="border:0; display: block;" 
@@ -417,7 +464,11 @@
         💬 WhatsApp पर चैट करें
     </a>
 
-    
+    <script>
+function toggleMenu() {
+    document.getElementById("nav-menu").classList.toggle("show");
+}
+</script>
 
 </body>
 </html>
