@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonalika Sikander DI 750 III | Official Style</title>
+    <style>
+        :root { 
+            --sonalika-red: #d71920; 
+            --sonalika-dark-red: #b00e14;
+            --gold: #D4AF37; 
+            --dark-grey: #333333; 
+            --light-bg: #f4f4f4;
+        }
+        
+        body { 
+            font-family: 'Roboto', sans-serif; 
+            margin: 0; padding: 0; 
+            background-color: #ffffff; 
+            color: var(--dark-grey);
+            overflow-x: hidden;
+        }
+
+        
+        .brand-bar h2 {
+            margin: 0;
+            color: #fff;
+            font-family: 'Oswald', sans-serif;
+            letter-spacing: 2px;
+            font-size: 2rem;
+        }
+
+        /* 2. Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('field-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 60px 20px;
+            text-align: center;
+            color: #fff;
+            border-bottom: 5px solid var(--gold);
+        }
+        .hero-section h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 3.5rem;
+            margin: 0;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 0px var(--sonalika-red);
+        }
+        .hero-tagline {
+            font-size: 1.4rem;
+            margin-top: 10px;
+            font-weight: 500;
+            color: var(--gold);
+        }
+
+        /* 3. Main Product Showcase (Cleaned Up) */
+        .product-showcase {
+            max-width: 1100px;
+            margin: -40px auto 40px;
+            background: #fff;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            display: flex;
+            flex-wrap: wrap;
+            overflow: hidden;
+        }
+        
+        .product-image-col {
+            flex: 1;
+            min-width: 350px;
+            background: #f9f9f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+        .product-image-col img {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.2));
+            transition: transform 0.3s;
+        }
+        .product-image-col img:hover { transform: scale(1.02); }
+
+        .product-details-col {
+            flex: 1;
+            min-width: 350px;
+            padding: 50px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .badge {
+            background: var(--gold);
+            color: #000;
+            padding: 5px 10px;
+            font-weight: bold;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 15px;
+            align-self: flex-start;
+        }
+        .product-details-col h2 {
+            font-family: 'Oswald';
+            color: var(--sonalika-red);
+            font-size: 2.8rem;
+            margin: 0 0 20px 0;
+            line-height: 1.2;
+        }
+        .product-details-col p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .btn-primary {
+            background-color: var(--sonalika-red);
+            color: #fff;
+            padding: 18px 45px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            border-radius: 4px;
+            display: inline-block;
+            text-transform: uppercase;
+            transition: 0.2s;
+            border: 2px solid var(--sonalika-red);
+            text-align: center;
+            align-self: flex-start;
+        }
+        .btn-primary:hover {
+            background-color: #fff;
+            color: var(--sonalika-red);
+        }
+
+        /* 4. Features Section */
+        .section-title {
+            text-align: center;
+            font-family: 'Oswald';
+            color: var(--sonalika-red);
+            font-size: 2.2rem;
+            margin-top: 60px;
+            text-transform: uppercase;
+        }
+        .features-grid {
+            max-width: 1100px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 0 20px;
+        }
+        .feature-card {
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+        .feature-card:hover {
+            box-shadow: 0 10px 25px rgba(215, 25, 32, 0.15);
+            border-color: var(--sonalika-red);
+        }
+        .feature-img-box {
+            height: 200px;
+            background: #f4f4f4;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .feature-img-box img { max-height: 160px; max-width: 90%; object-fit: contain; }
+        .feature-content { padding: 20px; text-align: center; }
+        .feature-content h3 { margin: 0 0 10px; color: var(--dark-grey); font-family: 'Oswald'; }
+
+        /* 5. Detailed Specs Table */
+        .specs-container {
+            background: var(--light-bg);
+            padding: 60px 20px;
+            margin-top: 60px;
+        }
+        .specs-box { max-width: 900px; margin: 0 auto; background: #fff; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        
+        table { width: 100%; border-collapse: collapse; }
+        th { 
+            background: var(--dark-grey); 
+            color: #fff; 
+            padding: 20px; 
+            text-align: left; 
+            font-family: 'Oswald'; 
+            font-size: 1.2rem;
+            border-left: 5px solid var(--sonalika-red);
+        }
+        td { padding: 16px; border-bottom: 1px solid #eee; font-size: 1rem; color: #444; }
+        tr:last-child td { border-bottom: none; }
+        tr:hover td { background-color: #fafafa; }
+        .label { font-weight: 700; color: #222; width: 40%; }
+
+        
+    </style>
+</head>
+<body>
+
+    
+    <!-- Hero Header -->
+    <section class="hero-section">
+        <h1>SIKANDER DI 750 III</h1>
+        <p class="hero-tagline">"सब से कम डीजल में, सबसे ज्यादा ताकत और रफ़्तार"</p>
+    </section>
+
+    <!-- Main Product Card (Cleaned) -->
+    <div class="product-showcase">
+        <div class="product-image-col">
+            <!-- Image here -->
+            <img src="y.webp" alt="Sonalika Sikander DI 750 III Side View">
+        </div>
+        <div class="product-details-col">
+            <span class="badge">Best Seller in 55 HP</span>
+            <h2>Sikander DI 750 III</h2>
+            <p>सोनालिका सिकंदर DI 750 III एक 55 HP श्रेणी का शक्तिशाली ट्रैक्टर है। इसमें 4 सिलेंडर इंजन और HDM (Heavy Duty Mileage) तकनीक है जो कम डीजल में भारी काम आसानी से करता है। यह भारतीय किसानों के लिए शक्ति और बचत का सही संतुलन है।</p>
+            
+            <!-- Restored Booking Button -->
+            <a href="book2.html" class="btn-primary">BOOK NOW / अभी बुक करें</a>
+        </div>
+    </div>
+
+    <!-- Features Grid -->
+    <h2 class="section-title">🌟 प्रमुख फीचर्स (Key Features)</h2>
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="feature-img-box"><img src="y1.png" alt="Engine"></div>
+            <div class="feature-content">
+                <h3>4 सिलेंडर HDM इंजन</h3>
+                <p>3707 CC का बड़ा इंजन जो 235 Nm का टॉर्क प्रदान करता है।</p>
+            </div>
+        </div>
+        <div class="feature-card">
+            <div class="feature-img-box"><img src="y7.png" alt="Gearbox"></div>
+            <div class="feature-content">
+                <h3>pro+Bumper</h3>
+                <p>pro+ meatel high quality bumper</p>
+            </div>
+        </div>
+        <div class="feature-card">
+            <div class="feature-img-box"><img src="p.png" alt="Steering"></div>
+            <div class="feature-content">
+                <h3>Power Steering</h3>
+                <p>बेहतर कण्ट्रोल और थकान मुक्त ड्राइविंग अनुभव।</p>
+            </div>
+        </div>
+        <div class="feature-card">
+            <div class="feature-img-box"><img src="y6.png" alt="Lift"></div>
+            <div class="feature-content">
+                <h3>Delux seats</h3>
+                <p>Ergo Seats more Comfortable 
+                </p>
+            </div>
+        </div>
+        <div class="feature-card">
+            <div class="feature-img-box"><img src="brake.webp" alt="Brakes"></div>
+            <div class="feature-content">
+                <h3>Oil Immersed Brakes</h3>
+                <p>तेल में डूबे ब्रेक जो कम रखरखाव में लम्बा साथ दें।</p>
+            </div>
+        </div>
+        <div class="feature-card">
+            <div class="feature-img-box"><img src="y3.png" alt="Design"></div>
+            <div class="feature-content">
+                <h3>Tail Lamp </h3>
+                <p>LED Tail Lamp Unique Identity</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Full Specs Table -->
+    <div class="specs-container">
+        <div class="specs-box">
+            <table>
+                <thead>
+                    <tr><th colspan="2">🛠️ TECHNICAL SPECIFICATIONS (तकनीकी विवरण)</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td class="label">Horse Power (HP)</td><td>55 HP Category</td></tr>
+                    <tr><td class="label">इंजन (Engine)</td><td>4 Cylinder, 3707 CC, Water Cooled</td></tr>
+                    <tr><td class="label">अधिकतम टॉर्क (Torque)</td><td>235 Nm</td></tr>
+                    <tr><td class="label">आरपीएम (Rated RPM)</td><td>2000 RPM</td></tr>
+                    <tr><td class="label">गियरबॉक्स (Gearbox)</td><td>8 फॉरवर्ड + 2 रिवर्स (12+12 शटल टेक ऑप्शनल) गियरबॉक्स।</td></tr>
+                    <tr><td class="label">क्लच (Clutch)</td><td>Dual / Single Clutch Option</td></tr>
+                    <tr><td class="label">पी.टी.ओ. (PTO)</td><td>540 RPM / Reverse PTO</td></tr>
+                    <tr><td class="label">लिफ्टिंग क्षमता (Lift)</td><td>2200 Kg (High Lift)</td></tr>
+                    <tr><td class="label">ब्रेक (Brakes)</td><td>Oil Immersed Brakes (OIB)</td></tr>
+                    <tr><td class="label">स्टीयरिंग (Steering)</td><td>Power Steering</td></tr>
+                    <tr><td class="label">टायर (Front)</td><td>7.5 x 16</td></tr>
+                    <tr><td class="label">टायर (Rear)</td><td>14.9 x 28 / 16.9 x 28 (Optional)</td></tr>
+                    <tr><td class="label">बैटरी (Battery)</td><td>12V, 88Ah</td></tr>
+                    <tr><td class="label">वारंटी (Warranty)</td><td>5 Years</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    
+</body>
+</html>

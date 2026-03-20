@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonalika DI 50 Sikander 4WD | Official Style</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root { --sonalika-red: #d71920; --gold: #D4AF37; --light-grey: #f9f9f9; }
+        
+        body { 
+            font-family: 'Roboto', sans-serif; 
+            margin: 0; padding: 0; 
+            background-color: #ffffff; /* Official White Background */
+            color: #333;
+        }
+
+        /* 1. Official Style Header */
+        .header-section {
+            background-color: var(--light-grey);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--sonalika-red);
+        }
+        .header-section h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2.8rem;
+            color: var(--sonalika-red);
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        /* 2. Compact Main Card */
+        .product-card {
+            max-width: 1000px;
+            margin: 40px auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px;
+        }
+
+        .product-card img {
+            width: 400px; /* FIXED AT 400PX */
+            height: auto;
+            border-radius: 10px;
+            filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+        }
+
+        .product-info { flex: 1; min-width: 320px; }
+        .product-info h2 { font-family: 'Oswald'; color: var(--sonalika-red); font-size: 2.2rem; margin-top: 0; }
+        .product-info p { font-size: 1.1rem; line-height: 1.6; color: #555; }
+
+        /* 3. Three-Column Features Grid (Wahi Purana Style) */
+        .features-grid {
+            max-width: 1100px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 COLUMNS ONLY */
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        /* Mobile par 1 column dikhega */
+        @media (max-width: 768px) {
+            .features-grid { grid-template-columns: 1fr; }
+            .product-card img { width: 100%; max-width: 350px; }
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 15px;
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+        .feature-item:hover { border-color: var(--sonalika-red); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .feature-item img { width: 100%; height: 220px; object-fit: cover; border-radius: 8px; }
+        .feature-item h3 { font-family: 'Oswald'; color: var(--sonalika-red); margin-top: 15px; }
+
+        /* 4. Complete Detailed Table */
+        .specs-box {
+            max-width: 950px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+        .specs-box h2 { font-family: 'Oswald'; text-align: center; border-bottom: 2px solid var(--sonalika-red); padding-bottom: 10px; margin-bottom: 30px; }
+        
+        table { width: 100%; border-collapse: collapse; background: #fff; }
+        th { background: #333; color: #fff; padding: 18px; text-align: left; font-family: 'Oswald'; }
+        td { padding: 15px; border-bottom: 1px solid #eee; font-size: 1.1rem; }
+        .label { font-weight: bold; color: #666; width: 45%; }
+
+        .btn-red {
+            background-color: var(--sonalika-red);
+            color: #fff;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div style="padding: 15px;"><a href="index.html" style="color: #666; text-decoration: none; font-weight: bold;">← BACK TO RANGE</a></div>
+
+    <section class="header-section">
+        <h1>DI 50 SIKANDER (4-WHEEL DRIVE)</h1>
+        <p style="margin: 5px 0; color: #666; font-weight: bold;">पावर और ग्रिप का असली राजा</p>
+    </section>
+
+    <!-- Main Card - Compact View -->
+    <div class="product-card">
+        <img src="tiger.webp" alt="Sonalika DI 50 4WD Main">
+        <div class="product-info">
+            <h2>Sonalika DI 50 Sikander 4WD</h2>
+            <p>भारी मिट्टी और चुनौतीपूर्ण कृषि कार्यों के लिए डिज़ाइन किया गया 52 HP का यह ट्रैक्टर 4-व्हील ड्राइव तकनीक के साथ आता है, जो आपको देता है बेहतरीन खिंचाई और ज़बरदस्त पकड़।</p>
+            <a href="book2.html" class="btn-red">BOOK NOW / अभी बुक करें</a>
+        </div>
+    </div>
+
+    <!-- 3-Column Features Section -->
+    <h2 style="text-align: center; font-family: 'Oswald'; color: var(--sonalika-red); margin-top: 60px;">📋 प्रमुख फीचर्स (Key Features)</h2>
+    <div class="features-grid">
+        <div class="feature-item">
+            <img src="z1.jpg" alt="Headlamps">
+            <h3>Twin Barrel Headlamps</h3>
+            <p>रात में बेहतर रोशनी के लिए स्टाइलिश और पावरफुल लाइट्स।</p>
+        </div>
+        <div class="feature-item">
+            <img src="z2.jpg" alt="4WD Axle">
+            <h3>Plush Branded Seats</h3>
+            <p>plush branded seats 4 way adjustments</p>
+        </div>
+        <div class="feature-item">
+            <img src="z3.jpg" alt="Lift">
+            <h3>SuperLuxe DRL</h3>
+            <p>रात में बेहतर रोशनी के लिए स्टाइलिश और पावरफुल लाइट्स।</p>
+        </div>
+        <div class="feature-item">
+            <img src="z4.jpg" alt="Steering">
+            <h3>WorkSpace</h3>
+            <p>XL Wide workspace</p>
+        </div>
+        <div class="feature-item">
+            <img src="z5.jpg" alt="Steering">
+            <h3>High Stance Seating</h3>
+            <p>180 Degree view</p>
+        </div>
+        <div class="feature-item">
+            <img src="z6.jpg" alt="Steering">
+            <h3>Permium Chrome Trims</h3>
+            <p></p>
+        </div>
+    </div>
+
+    <!-- Full Tech Specs Table -->
+    <div class="specs-box">
+        <h2>🛠️ तकनीकी विशिष्टता (FULL SPECIFICATIONS)</h2>
+        <table>
+            <thead>
+                <tr><th colspan="2">TECHNICAL SPECIFICATIONS</th></tr>
+            </thead>
+            <tbody>
+                <tr><td class="label">Horse Power (HP)</td><td>52 HP Category</td></tr>
+                <tr><td class="label">इंजन (Engine)</td><td>3 Cylinder, 3065 CC</td></tr>
+                <tr><td class="label">अधिकतम टॉर्क (Torque)</td><td>210 Nm</td></tr>
+                <tr><td class="label">Drive Type</td><td>4-Wheel Drive (4WD)</td></tr>
+                <tr><td class="label">इंजन प्रकार (Type)</td><td>4-स्ट्रोक, डायरेक्ट इंजेक्शन डीजल इंजन</td></tr>
+                <tr><td class="label">गियरबॉक्स (Gearbox)</td><td>8 Forward + 2 Reverse</td></tr>
+                <tr><td class="label">लिफ्टिंग क्षमता (Lift)</td><td>2000 Kg</td></tr>
+                <tr><td class="label">क्लच टाइप (Clutch)</td><td>Single / Dual Clutch Option</td></tr>
+                <tr><td class="label">ब्रेक टाइप (Brakes)</td><td>Oil Immersed Brakes (OIB)</td></tr>
+                <tr><td class="label">पी.टी.ओ. (PTO) पावर</td><td>44.2 HP</td></tr>
+                <tr><td class="label">टायर साइज (Front)</td><td>8.3 X 20 / 9.5 X 24</td></tr>
+                <tr><td class="label">टायर साइज (Rear)</td><td>14.9 X 28 / 16.9 X 28</td></tr>
+                <tr><td class="label">वारंटी (Warranty)</td><td>2 Years / 2000 Hours</td></tr>
+                <tr><td class="label">विकल्प (Options)</td><td>2WD/4WD both available</td></tr>
+                <tr><td class="label">फ्यूल टैंक (Fuel Tank)</td><td>55 Liters</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

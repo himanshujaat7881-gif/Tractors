@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>सोनालिका ट्रैक्टर डीलरशिप | [SHREE TEJA JI TRACTORS]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    
+        /* --- CSS Styling --- */
+        body {
+
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-repeat: no-repeat;
+            color: #333;
+            background-color: salmon;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #D32F2F; /* सोनालिका का लाल रंग */
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 1.5em;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section (आकर्षक बैनर) */
+        #hero {
+            background: url('view.jpg') no-repeat center center/cover; /* इस URL को अपने इमेज से बदलें */
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        #hero h2 {
+            
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+        #hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+        .cta-button {
+            background-color: #FFC107; /* आकर्षक पीला रंग */
+            color: #333;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: red;
+        }
+
+        /* Main Content Sections */
+        
+        #tractor-table-id {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    min-width: 800px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    background-color: white;
+}
+
+#tractor-table-id thead tr {
+    background-color: #d71920; /* Sonalika Red */
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+}
+
+#tractor-table-id th, 
+#tractor-table-id td {
+    padding: 15px 20px;
+    border: 1px solid #eeeeee;
+}
+
+/* Alternate Rows for better readability */
+#tractor-table-id tbody tr:nth-of-type(even) {
+    background-color: #fdf2f2;
+}
+
+/* Hover effect like professional agency sites */
+#tractor-table-id tbody tr:hover {
+    background-color: #fff9e6; /* Light Gold Tint */
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#tractor-table-id tbody tr:last-of-type {
+    border-bottom: 3px solid #d71920;
+}
+
+/* Click Here Links Styling */
+#tractor-table-id a {
+    color: #d71920;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #d71920;
+    padding: 5px 12px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+#tractor-table-id a:hover {
+    background-color: #d71920;
+    color: white;
+}
+        
+
+        /* Product Card */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .product-card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: left;
+        }
+        .product-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        .product-card h4 {
+            color: #333;
+            margin-top: 0;
+        }
+        .product-card p {
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* WhatsApp Button (Floating) */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25D366;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2em;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+        }
+    
+</style>
+    <header>
+        <h1>🚜 SHREE VEER TEJA JI MOTORS</h1>
+        <nav>
+            <a href="#products">Tractors</a>
+            <a href="#calculator">EMI कैलकुलेटर</a>
+            <a href="#contact">संपर्क</a>
+            <a href="#All Models">सभी मॉडल</a>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h2>शक्ति, विश्वास और आपके खेत का साथी।</h2>
+        <p>सोनालिका ट्रैक्टरों की पूरी रेंज और बेहतरीन डीलरशिप सेवाएँ।</p>
+        <a href="#products" class="cta-button">सभी मॉडल देखें</a>
+    </section>
+
+    <section id="products" >
+        <h3 style="text-align: center; font-size:30px;">✨ हमारे लोकप्रिय मॉडल</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="1.webp" alt="Sonalika DI 35">
+                <h4>सोनालिका DI 35</h4>
+                <p><strong>HP:</strong> 35 HP | <strong>इंजन:</strong> 2780cc | 4WD विकल्प उपलब्ध।</p>
+                <a href="di 35.html" style="color:#D32F2F; font-weight: bold;">अधिक जानें &raquo;</a>
+            </div>
+            <div class="product-card">
+                <img src="gold.jpg" alt="Sonalika Sikander" height="60px" >
+                
+                <h4>Sonalika DI 745 III Gold</h4>
+                <p><strong>HP:</strong> 50 HP | <strong>विशेषता:</strong> उच्च टोक़, ईंधन कुशल।</p>
+                <a href="gold.html" style="color:#D32F2F; font-weight: bold;">अधिक जानें &raquo;</a>
+            </div>
+            <div class="product-card">
+                <img src="maharaja.png" alt="Sonalika Worldtrac">
+                <h4>Sonalika DI 745||| Maharaja</h4>
+                <p><strong>HP:</strong> 55 HP | <strong>प्रौद्योगिकी:</strong> उन्नत एर्गोनॉमिक्स।</p>
+                <a href="maharaja.html" style="color:#D32F2F; font-weight: bold;">अधिक जानें &raquo;</a>
+            </div>
+        </div>
+    </section>
+        <section style="padding: 20px; overflow-x: auto;">
+    <h1 style="color:#d71920; text-align:center; font-family: 'Oswald', sans-serif;">🚜 Sonalika Tractor Range (35 HP to 60 HP)</h1>
+    
+    <table id="tractor-table-id">
+        <thead>
+            <tr>
+                <th>S.NO.</th>
+                <th>Model Name</th>
+                <th>Series</th>
+                <th>Horse Power (HP)</th>
+                <th>Price Range*</th>
+                <th>Check Details</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 35-39 HP Range -->
+            <tr><td>1.</td><td>Sonalika DI 35</td><td>SIKANDER</td><td>35 HP</td><td>₹ 5.60L+</td><td><a href="di 35.html">Click Here</a></td></tr>
+            
+            
+            <!-- 40-45 HP Range -->
+            <tr><td>2.</td><td>Sonalika DI 740</td><td>SIKANDER</td><td>42 HP</td><td>₹ 6.20L+</td><td><a href="di35rx.html">Click Here</a></td></tr>
+            
+            <tr><td>3.</td><td>Sonalika DI 745 III</td><td>Maharaja</td><td>50 HP</td><td>₹ 7.45L+</td><td><a href="maharaja.html">Click Here</a></td></tr>
+            <tr><td>4.</td><td>Sonalika DI 55 III</td><td>GOLD SERIES</td><td>55 HP</td><td>₹ 8.10L+</td><td><a href="gold.html">Click Here</a></td></tr>
+            <!-- 50-55 HP Range -->            
+            <tr><td>5.</td><td>Sonalika Tiger 50</td><td>TIGER (CRDI)</td><td>52 HP</td><td>₹ 8.20L+</td><td><a href="tigerdi55.html">Click Here</a></td></tr>
+            <tr><td>6.</td><td>Sonalika DI 750 III</td><td>SIKANDER</td><td>55 HP</td><td>₹ 7.70L+</td><td><a href="di750.html">Click Here</a></td></tr>
+            <!-- 60 HP Range
+            <tr><td>7.</td><td>Sonalika DI 750 III</td><td>MAHARAJA</td><td>55 HP</td><td>₹ 7.85L+</td><td><a href="di750m.html">Click Here</a></td></tr>
+             
+            <tr><td>8.</td><td>Sonalika Tiger DI 55</td><td>TIGER</td><td>55 HP</td><td>₹ 9.30L+</td><td><a href="tiger55.html">Click Here</a></td></tr>
+
+            
+            <tr><td>9.</td><td>Sonalika DI 60</td><td>SIKANDER RX</td><td>60 HP</td><td>₹ 8.70L+</td><td><a href="di60.html">Click Here</a></td></tr>
+            <tr><td>10.</td><td>Sonalika DI 60 III</td><td>MAHABALI</td><td>60 HP</td><td>₹ 8.90L+</td><td><a href="di60m.html">Click Here</a></td></tr>
+            <tr><td>11.</td><td>Sonalika Tiger DI 60</td><td>TIGER</td><td>60 HP</td><td>₹ 9.90L+</td><td><a href="tiger60.html">Click Here</a></td></tr>
+            <tr><td>12.</td><td>Sonalika Worldtrac 60</td><td>WORLDTRAC</td><td>60 HP</td><td>₹ 8.80L+</td><td><a href="wt60.html">Click Here</a></td></tr>
+        -->
+           
+        </tbody>
+    </table>
+    <p style="text-align: right; font-size: 12px; color: #666;">*कीमतें आपके नजदीकी नीमकाथाना शोरूम पर अलग हो सकती हैं।</p>
+</section>
+           
+        <section id="calculator" style="
+    background: #fdfdfd; 
+    padding: 40px 20px; 
+    border-radius: 15px; 
+    max-width: 600px; 
+    margin: 40px auto; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+    font-family: 'Roboto', sans-serif;
+    border-top: 5px solid #d71920;">
+
+    <h3 style="color: #d71920; text-align: center; font-size: 1.8rem; margin-bottom: 10px;">🚜 ट्रैक्टर EMI कैलकुलेटर</h3>
+    <p style="text-align: center; color: #666; margin-bottom: 30px;">अपनी मासिक किस्त और कुल भुगतान की सटीक गणना करें।</p>
+
+    <form id="emiForm" style="display: flex; flex-direction: column; gap: 15px;">
+        <div style="display: flex; flex-direction: column;">
+            <label for="principal" style="font-weight: bold; margin-bottom: 5px;">ऋण राशि (Loan Amount ₹):</label>
+            <input type="number" id="principal" value="500000" required style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem;">
+        </div>
+
+        <div style="display: flex; gap: 10px;">
+            <div style="flex: 1; display: flex; flex-direction: column;">
+                <label for="rate" style="font-weight: bold; margin-bottom: 5px;">ब्याज दर (%):</label>
+                <input type="number" id="rate" value="10" step="0.1" required style="padding: 12px; border: 1px solid #ccc; border-radius: 5px;">
+            </div>
+            <div style="flex: 1; display: flex; flex-direction: column;">
+                <label for="time" style="font-weight: bold; margin-bottom: 5px;">अवधि (वर्षों में):</label>
+                <input type="number" id="time" value="5" required style="padding: 12px; border: 1px solid #ccc; border-radius: 5px;">
+            </div>
+        </div>
+
+        <button type="submit" style="
+            background: #d71920; 
+            color: white; 
+            border: none; 
+            padding: 15px; 
+            font-size: 1.1rem; 
+            font-weight: bold; 
+            border-radius: 5px; 
+            cursor: pointer; 
+            transition: 0.3s;
+            margin-top: 10px;">📊 EMI की गणना करें</button>
+    </form>
+
+    <!-- Results Display -->
+    <div id="result-box" style="margin-top: 30px; display: none; background: #fff5f5; padding: 20px; border-radius: 10px; border-left: 5px solid #d71920;">
+        <div style="margin-bottom: 10px; font-size: 1.1rem;">मासिक EMI: <span id="monthly-emi" style="font-weight: bold; color: #d71920;">₹0</span></div>
+        <div style="margin-bottom: 10px; font-size: 1.1rem;">कुल महीने: <span id="total-months" style="font-weight: bold; color: #333;">0</span></div>
+        <div style="margin-bottom: 10px; font-size: 1.1rem;">कुल ब्याज (Total Interest): <span id="total-interest" style="font-weight: bold; color: #333;">₹0</span></div>
+        <hr style="border: 0; border-top: 1px solid #ddd;">
+        <div style="font-size: 1.2rem; margin-top: 10px;">कुल भुगतान (Total Amount): <span id="total-payable" style="font-weight: bold; color: #2ecc71;">₹0</span></div>
+    </div>
+</section>
+
+<script>
+    document.getElementById('emiForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        let P = parseFloat(document.getElementById('principal').value);
+        let annualRate = parseFloat(document.getElementById('rate').value);
+        let years = parseFloat(document.getElementById('time').value);
+
+        let r = annualRate / (12 * 100); // Monthly Interest Rate
+        let n = years * 12; // Total Months
+
+        // EMI Formula: P * r * (1+r)^n / ((1+r)^n - 1)
+        let emi = (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+        let totalPayable = emi * n;
+        let totalInterest = totalPayable - P;
+
+        // Display Results
+        document.getElementById('result-box').style.display = 'block';
+        document.getElementById('monthly-emi').innerText = '₹' + Math.round(emi).toLocaleString('en-IN');
+        document.getElementById('total-months').innerText = n + ' महीने';
+        document.getElementById('total-interest').innerText = '₹' + Math.round(totalInterest).toLocaleString('en-IN');
+        document.getElementById('total-payable').innerText = '₹' + Math.round(totalPayable).toLocaleString('en-IN');
+    });
+</script>
+<section id="contact-location" style="background: #fdfdfd; padding: 60px 20px; font-family: 'Roboto', sans-serif; border-top: 5px solid #d71920;">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
+        
+        <!-- Left Side: Address & Direct Actions -->
+        <div style="flex: 1; min-width: 320px;">
+            <h2 style="color: #d71920; font-family: 'Oswald', sans-serif; font-size: 2.5rem; margin-top: 0;">📍 हमारा शोरूम (Our Showroom)</h2>
+            <p style="color: #555; font-size: 1.2rem; line-height: 1.6;">
+                सोनालिका के नए भव्य शोरूम पर आपका स्वागत है। बेहतरीन सर्विस और नए मॉडल्स के लिए आज ही पधारें।
+            </p>
+            
+            <!-- Address Card -->
+            <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-left: 6px solid #d71920; margin-bottom: 25px;">
+                <h4 style="margin: 0; color: #333; font-size: 1.1rem;">🏠 पता (Address):</h4>
+                <p style="margin: 8px 0; color: #666; font-size: 1.1rem; line-height: 1.5;">
+                    कोटपूतली रोड, गाँवड़ी मोड़,<br>
+                    नीमकाथाना, सीकर (राजस्थान)
+                </p>
+            </div>
+
+            <!-- Contact Numbers -->
+            <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 30px;">
+                <div style="flex: 1; min-width: 200px; background: #fff; padding: 15px; border-radius: 8px; border: 1px solid #ddd;">
+                    <span style="display: block; font-size: 0.9rem; color: #888;">📞 फ़ोन (Calling):</span>
+                    <a href="tel:9829691452" style="color: #d71920; text-decoration: none; font-weight: bold; font-size: 1.2rem;">98296-91452</a>
+                </div>
+                <div style="flex: 1; min-width: 200px; background: #fff; padding: 15px; border-radius: 8px; border: 1px solid #ddd;">
+                    <span style="display: block; font-size: 0.9rem; color: #888;">💬 WhatsApp:</span>
+                    <!-- Number fixed in the link below -->
+                    <a href="https://wa.me" target="_blank" style="color: #25D366; text-decoration: none; font-weight: bold; font-size: 1.2rem;">98285-25893</a>
+                </div>
+            </div>
+
+            <!-- Quick Action Buttons -->
+            <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                <!-- WhatsApp Link Fixed -->
+                <a href="https://wa.me/9828525893" target="_blank" style="background: #25D366; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; display: flex; align-items: center; gap: 10px;">
+                    <img src="" width="20" alt="WA"> WhatsApp पर बात करें
+                </a>
+                <a href="tel:9829691452" style="background: #d71920; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold;">📞 अभी कॉल करें</a>
+            </div>
+        </div>
+
+        <!-- Right Side: Interactive Google Map -->
+        <div style="flex: 1.2; min-width: 320px; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.15); border: 1px solid #ddd;">
+            <!-- Map src fixed with the Shahpura/Neem Ka Thana location provided by you -->
+            <iframe 
+                src="" 
+                width="100%" 
+                height="500" 
+                style="border:0; display: block;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>                                                                                                               
+
+    <footer>
+        <p>&copy; 2026 सोनालिका डीलरशिप | [Himanshu Diwach] द्वारा विकसित</p>
+    </footer>
+
+    <a href="https://wa.me/9828525893" target="_blank" class="whatsapp-float">
+        💬 WhatsApp पर चैट करें
+    </a>
+
+    
+
+</body>
+</html>

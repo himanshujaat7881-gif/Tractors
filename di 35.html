@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonalika DI 35 Sikander - Official Dealership</title>
+    <!-- Modern Font -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --sonalika-red: #d71920;
+            --dark-grey: #333;
+            --light-bg: #f4f4f4;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--dark-grey);
+        }
+
+        /* Official Top Bar */
+        .top-nav {
+            background-color: white;
+            padding: 10px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid var(--sonalika-red);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .back-btn {
+            text-decoration: none;
+            color: var(--sonalika-red);
+            font-weight: bold;
+            border: 1px solid var(--sonalika-red);
+            padding: 5px 15px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+        .back-btn:hover { background: var(--sonalika-red); color: white; }
+
+        /* Main Product Card */
+        .product-container {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .product-image img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        .product-image img:hover { transform: scale(1.02); }
+
+        .product-info h2 {
+            font-family: 'Oswald', sans-serif;
+            color: var(--sonalika-red);
+            font-size: 2.5rem;
+            margin: 0 0 10px 0;
+        }
+
+        .tagline { color: #666; font-style: italic; margin-bottom: 20px; }
+
+        /* Buttons */
+        .btn-book {
+            background-color: var(--sonalika-red);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            text-transform: uppercase;
+            box-shadow: 0 4px 10px rgba(215, 25, 32, 0.3);
+        }
+        .btn-book:hover { opacity: 0.9; transform: translateY(-2px); }
+
+        /* Technical Table Style */
+        .specs-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .specs-section h1 {
+            background-color: var(--sonalika-red);
+            color: white;
+            padding: 15px;
+            font-family: 'Oswald';
+            text-align: center;
+            border-radius: 5px 5px 0 0;
+            margin-bottom: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border: 1px solid #ddd;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            font-size: 1.05rem;
+        }
+
+        tr:nth-child(even) { background-color: #fafafa; }
+        .feature-name { font-weight: bold; color: #000; width: 40%; }
+
+        /* Gallery Style */
+        .gallery-box {
+            background: white;
+            margin: 40px auto;
+            max-width: 1000px;
+            padding: 30px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            border-radius: 12px;
+        }
+
+        .gallery-box img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .gallery-box img:hover { border-color: var(--sonalika-red); }
+
+    </style>
+</head>
+<body>
+
+    <div class="top-nav">
+        <a href="index.html" class="back-btn">← Back</a>
+        <div style="font-family: 'Oswald'; font-weight: bold; color: var(--sonalika-red); font-size: 1.2rem;">SONALIKA SIKANDER SERIES</div>
+    </div>
+
+    <div class="product-container">
+        <div class="product-image">
+            <img src="1.webp" alt="Sonalika DI 35 Sikander">
+        </div>
+        <div class="product-info">
+            <h2>सोनालिका DI 35 सिकंदर</h2>
+            <p class="tagline">"चलेगा नहीं, दौड़ेगा! सबसे कम तेल में सबसे ज़्यादा काम।"</p>
+            <a href="book2.html" class="btn-book">अभी बुक करें (Book Now)</a>
+        </div>
+    </div>
+
+    <div class="specs-section">
+        <h1>📋 तकनीकी विवरण (Technical Specifications)</h1>
+        <table>
+            <tr><td class="feature-name">हॉर्सपावर (HP)</td><td>35 HP</td></tr>
+            <tr><td class="feature-name">इंजन क्षमता</td><td>3 सिलेंडर, 2780 CC</td></tr>
+            <tr><td class="feature-name">इंजन टाइप</td><td>4-स्ट्रोक, डायरेक्ट इंजेक्शन डीजल इंजन</td></tr>
+            <tr><td class="feature-name">माइलेज (अनुमानित)</td><td>लगभग 4.5 से 5.5 लीटर प्रति घंटा</td></tr>
+            <tr><td class="feature-name">गियरबॉक्स</td><td>8 फॉरवर्ड + 2 रिवर्स गियर</td></tr>
+            <tr><td class="feature-name">क्लच टाइप</td><td>सिंगल/ ड्यूल क्लच (विकल्प उपलब्ध)</td></tr>
+            <tr><td class="feature-name">पी.टी.ओ. (PTO) पावर</td><td>30 HP (लगभग)</td></tr>
+            <tr><td class="feature-name">लिफ्टिंग क्षमता</td><td>1800 किलोग्राम</td></tr>
+            <tr><td class="feature-name">ब्रेक</td><td>तेल में डूबे हुए ब्रेक (Oil Immersed Brakes)</td></tr>
+            <tr><td class="feature-name">स्टीयरing</td><td>मैनुअल / पावर स्टीयरिंग (विकल्प उपलब्ध)</td></tr>
+            <tr><td class="feature-name">टायर साइज़</td><td>फ्रंट: 6.00 X 16, रियर: 13.6 X 28</td></tr>
+            <tr><td class="feature-name">वारंटी</td><td>2 साल या 2000 घंटे</td></tr>
+            <tr><td class="feature-name" style="color: var(--sonalika-red);">अनुमानित कीमत</td><td style="font-weight: bold;">₹ 5.50 लाख से ₹ 6.00 लाख*</td></tr>
+        </table>
+    </div>
+
+    <div class="gallery-box">
+        <img src="front.webp" alt="Front View">
+        <img src="handel.webp" alt="Dashboard">
+        <img src="seat.webp" alt="Comfort Seat">
+        <img src="hook.webp" alt="Rear Hook">
+        <img src="pump.webp" alt="Hydraulic Pump">
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHREE TEJAJI MOTORS | Sonalika Dealership</title>
+    <style>
+        
+        body { background: #020b1a; 
+            color: white; 
+            font-family: 'Montserrat', sans-serif; 
+            overflow-x: hidden; }
+
+        /* Hero Section - Height Adjusted */
+        .hero { height: 70vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+         }
+        
+        .hero-img {
+            position: absolute;
+            width: 100%; height: 120%;
+            object-fit: cover;
+            opacity: 0.4;
+            filter: brightness(0.5) contrast(1.2);
+        }
+
+        .hero-title {
+            z-index: 10;
+            font-family: 'Syncopate', sans-serif;
+            font-size: 6vw;
+            text-align: center;
+            line-height: 0.9;
+        }
+        .brand-name { 
+            color: #ffffffbe; 
+            display: block;
+        }
+        .highlight { 
+            color: #ed1c24; 
+            display: block; 
+            font-size: 90px; 
+            text-shadow: 0 0 10px rgba(237, 28, 36, 0.4); 
+        }
+        .dealer-tag { font-size: 1.1rem; 
+            letter-spacing: 9px; 
+            color: #0054a6; 
+            margin: 3px; 
+            font-weight: 800; 
+            text-transform: uppercase;
+        }
+
+        /* Booking Section - Minimum Gap (1 Line) */
+        .booking-section {
+            padding: 10px 0 60px 0; /* Extremely tight gap */
+            background: linear-gradient(to bottom, #020b1a, #041a3d);
+            perspective: 2000px;
+        }
+
+        .form-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 8px solid #ed1c24;
+            padding: 40px;
+            width: 95%;
+            max-width: 1100px;
+            margin: 0 auto;
+            border-radius: 10px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+            backdrop-filter: blur(15px);
+        }
+
+        .form-info h2 { 
+            font-family: 'Syncopate', sans-serif; 
+            color: #ffffff; 
+            font-size: 1.8rem; 
+            margin-bottom: 10px;
+        }
+        
+        .sonalika-logo-text { 
+            color: #ed1c24; 
+            font-weight: 800; 
+            font-size: 1.2rem; 
+            margin-bottom: 5px; 
+            display: block;
+        }
+
+        .input-box { margin-bottom: 12px; }
+        .input-box label { 
+            display: block; 
+            margin-bottom: 4px; 
+            font-size: 0.65rem; 
+            letter-spacing: 1px; 
+            color: #aaa; 
+            font-weight: 600; 
+        }
+        .input-box input, .input-box select, .input-box textarea {
+            width: 100%; 
+            padding: 14px; 
+            background: rgba(0,0,0,0.5); 
+            border: 1px solid #333; 
+            color: white;
+            font-size: 0.95rem; 
+            border-radius: 5px; 
+            transition: 0.3s; 
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .input-box input:focus, .input-box select:focus, .input-box textarea:focus { 
+            border-color: #ed1c24; 
+            outline: none; 
+            background: rgba(0,0,0,0.7); }
+
+        .full-width { grid-column: span 2; }
+
+        .test-drive-btn {
+            grid-column: span 2;
+            padding: 18px;
+            background: #ed1c24;
+            color: #fff;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 1.1rem;
+            border: none;
+            cursor: pointer;
+            transition: 0.4s;
+            clip-path: polygon(0% 0%, 97% 0%, 100% 50%, 97% 100%, 0% 100%);
+            margin-top: 10px;
+        }
+
+        .test-drive-btn:hover { background: #fff; color: #ed1c24; transform: scale(1.01); }
+
+        @media (max-width: 900px) {
+            .form-card { grid-template-columns: 1fr; padding: 20px; }
+            .hero-title { font-size: 10vw; }
+            .hero { height: 50vh; }
+            .full-width { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <img class="hero-img" src="1.webp" alt="Sonalika">
+        <div style="z-index: 10; text-align: center;">
+            <h1 class="hero-title">
+                <span class="brand-name">SHREE TEJAJI</span>
+                <span class="highlight">MOTORS</span>
+            </h1>
+            <p class="dealer-tag">Authorised Sonalika Dealer</p>
+        </div>
+    </div>
+
+    <div class="booking-section">
+        <div class="form-card" id="formCard">
+            <div class="form-info">
+                <span class="sonalika-logo-text">SONALIKA TRACTORS</span>
+                <h2>TEST DRIVE REGISTRATION</h2>
+                <p style="font-size: 0.9rem; color: #bbb;">Desh ka bharosa, Shree Tejaji Motors. Sikander, Tiger Gold aur Mahabali series ke liye aaj hi apply karein.</p>
+                <div style="margin-top: 15px; border-left: 2px solid #ed1c24; padding-left: 15px; font-size: 0.85rem;">
+                    <p>✅ <strong>Gold Series</strong> | ✅ <strong>Maharaja</strong> | ✅ <strong>Sikander</strong></p>
+                    <img src="1.webp">
+                </div>
+            </div>
+            
+            <form id="testDriveForm">
+                <div class="input-box">
+                    <label>FARMER FULL NAME</label>
+                    <input type="text" placeholder="Naam likhein" required>
+                </div>
+                <div class="input-box">
+                    <label>CONTACT NUMBER</label>
+                    <input type="tel" placeholder="Mobile Number" pattern="[0-9]{10}" required>
+                </div>
+                <div class="input-box">
+                    <label>SELECT SONALIKA MODEL</label>
+                    <select required>
+                        <option value="">-- Choose Model --</option>
+                        <optgroup label="Tiger Series">
+                            <option>Tiger DI 65 Gold</option>
+                            <option>Tiger DI 55 Gold</option>
+                            <option>Tiger DI 50 Gold</option>
+                        </optgroup>
+                        <optgroup label="Sikander Series">
+                            <option>Sikander RX 50 DLX</option>
+                            <option>Sikander RX 42 / 47</option>
+                            <option>Sikander RX 750</option>
+                        </optgroup>
+                        <optgroup label="Maharaja (Mahabali) Series">
+                            <option>Mahabali RX 42 (Puddling)</option>
+                            <option>Mahabali RX 47</option>
+                            <option>Maharaja Special Edition</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <div class="input-box">
+                    <label>TEST DRIVE DATE</label>
+                    <input type="date" required>
+                </div>
+                <div class="input-box full-width">
+                    <label>VILLAGE / TEHSIL ADDRESS</label>
+                    <textarea rows="2" placeholder="Apna poora pata likhein (Village, Tehsil, District)" required></textarea>
+                </div>
+                <button type="submit" class="test-drive-btn">CONFIRM TEST DRIVE REQUEST</button>
+            </form>
+        </div>
+    </div>
+
+    
+    <script>
+      /*  gsap.registerPlugin(ScrollTrigger);
+        gsap.to(".hero-img", {
+            scrollTrigger: { trigger: ".hero", start: "top top", scrub: 1 },
+            scale: 1.1,
+            y: 50
+        });
+        gsap.from(".form-card", {
+            scrollTrigger: { trigger: ".booking-section", start: "top 95%", scrub: 1 },
+            opacity: 0,
+            y: 30
+        });
+        */
+    </script>
+    
+</body>
+</html>

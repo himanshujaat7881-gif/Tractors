@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonalika Gold Series DI-55 - Official Style</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --dark-blue: #001a33;
+        }
+
+        body {
+            background-color: var(--dark-blue);
+            color: white;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Video Player Section with Poster Support */
+        .video-player-box {
+            background: #000;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 3px solid var(--gold);
+        }
+
+        video {
+            width: 90%;
+            max-width: 900px;
+            border-radius: 10px;
+            border: 1px solid #444;
+            /* Poster image fill mode */
+            object-fit: cover;
+            background-color: #000;
+        }
+
+        /* Product Card */
+        .product-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            margin: 30px auto;
+            max-width: 950px;
+            border-radius: 10px;
+            border: 2px solid var(--gold);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .product-card img {
+            width: 400px;
+            border-radius: 8px;
+            border: 2px solid white;
+        }
+
+        .product-info h2 {
+            font-family: 'Oswald', sans-serif;
+            color: var(--gold);
+            margin: 0 0 15px 0;
+            font-size: 2.2rem;
+        }
+
+        /* Full Details Table */
+        .specs-container {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--gold);
+        }
+
+        th { 
+            background: var(--gold); 
+            color: black; 
+            padding: 18px; 
+            text-align: left; 
+            font-family: 'Oswald'; 
+            font-size: 1.4rem;
+        }
+
+        td { 
+            padding: 15px; 
+            border-bottom: 1px solid rgba(255,255,255,0.1); 
+            font-size: 1.1rem;
+        }
+
+        .btn-gold {
+            background: linear-gradient(45deg, #BF953F, #FCF6BA, #AA771C);
+            color: black;
+            padding: 15px 40px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            font-size: 1.2rem;
+        }
+
+        .back-nav {
+            display: inline-block;
+            margin: 15px;
+            color: white;
+            text-decoration: none;
+            background: #333;
+            padding: 8px 15px;
+            border-radius: 4px;
+        }
+
+        .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            padding: 40px 0;
+        }
+
+        .gallery-grid img {
+            border: 2px solid var(--gold);
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="back-nav">← पीछे जाएं (Back)</a>
+
+    <!-- Video Player with Poster Added -->
+    <div class="video-player-box">
+        <video controls poster="goldseries.webp">
+            <source src="xyz.mp4" type="video/mp4">
+            आपका ब्राउज़र वीडियो सपोर्ट नहीं करता।
+        </video>
+    </div>
+
+    <!-- Product Card -->
+    <div class="product-card">
+        <img src="goldseries.webp" alt="Sonalika Gold DI-55">
+        <div class="product-info">
+            <h2>SONALIKA GOLD DI-55 |||</h2>
+            <a href="book2.html" class="btn-gold">अभी बुक करें (BOOK NOW)</a>
+        </div>
+    </div>
+
+    <div class="specs-container">
+        <h1 style="color:var(--gold); text-align:center; font-family:'Oswald';">📋 मुख्य विशेषताएँ (Complete Detail List)</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>विशेषता (Feature)</th> 	
+                    <th>विवरण (Detail)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>हॉर्सपावर (HP)</td><td>55 HP श्रेणी</td></tr>
+                <tr><td>अधिकतम टॉर्क (Max Torque)</td><td>235 Nm</td></tr>
+                <tr><td>इंजन</td><td>4 सिलेंडर, 4087 CC</td></tr>
+                <tr><td>इंजन टाइप</td><td>4-स्ट्रोक, वाटर कूल्ड, डायरेक्ट इंजेक्शन डीजल इंजन</td></tr>
+                <tr><td>माइलेज (अनुमानित)</td><td>लगभग 6.5 से 8.5 लीटर प्रति घंटा (लोड के अनुसार)</td></tr>
+                <tr><td>गियरबॉक्स</td><td>12 फॉरवर्ड + 12 रिवर्स (शटल टेक गियरबॉक्स)</td></tr>
+                <tr><td>क्लच टाइप</td><td>ड्यूल / इंडिपेंडेंट क्लच (विकल्प उपलब्ध)</td></tr>
+                <tr><td>पी.टी.ओ. (PTO) पावर</td><td>47.3 HP</td></tr>
+                <tr><td>पी.टी.ओ. आरपीएम</td><td>540 RPM और रिवर्स पी.टी.ओ. (RPTO)</td></tr>
+                <tr><td>लिफ्टिंग क्षमता</td><td>2000 किलोग्राम से 2200 किलोग्राम तक</td></tr>
+                <tr><td>ब्रेक</td><td>तेल में डूबे हुए मल्टी डिस्क ब्रेक (OIB)</td></tr>
+                <tr><td>स्टीयरिंग</td><td>हाइड्रोस्टेटिक पावर स्टीयरिंग</td></tr>
+                <tr><td>टायर साइज</td><td>फ्रंट: 7.50 X 16, रियर: 16.9 X 28</td></tr>
+                <tr><td>वारंटी</td><td>5 साल या 5000 घंटे (कंपनी के नियमानुसार)</td></tr>
+                <tr><td>व्हील ड्राइव</td><td>2WD/4WD विकल्प उपलब्ध है</td></tr>
+            </tbody>
+        </table>
+
+        <h1 style="color:var(--gold); text-align:center; font-family:'Oswald'; margin-top:60px;">🖼️ प्रोडक्ट गैलरी (Gallery)</h1>
+        <div class="gallery-grid">
+            <img src="screen.jpeg" width="100%">
+            
+        </div>
+    </div>
+
+</body>
+</html>

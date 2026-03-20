@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonalika Maharaja DI 745 III | Official Style</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root { --sonalika-red: #d71920; --gold: #D4AF37; --light-grey: #f9f9f9; }
+        
+        body { 
+            font-family: 'Roboto', sans-serif; 
+            margin: 0; padding: 0; 
+            background-color: #ffffff; 
+            color: #333;
+        }
+
+        /* 1. Official Style Header */
+        .header-section {
+            background-color: var(--light-grey);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--sonalika-red);
+        }
+        .header-section h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2.8rem;
+            color: var(--sonalika-red);
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        /* 2. Compact Main Card (Image 400px + Text Side by Side) */
+        .product-card {
+            max-width: 1000px;
+            margin: 40px auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px;
+        }
+
+        .product-card img {
+            width: 400px; /* FIXED AT 400PX AS REQUESTED */
+            height: auto;
+            border-radius: 10px;
+            filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+        }
+
+        .product-info { flex: 1; min-width: 320px; }
+        .product-info h2 { font-family: 'Oswald'; color: var(--sonalika-red); font-size: 2.2rem; margin-top: 0; }
+        .product-info p { font-size: 1.1rem; line-height: 1.6; color: #555; }
+
+        /* 3. Three-Column Features Grid */
+        .features-grid {
+            max-width: 1100px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        @media (max-width: 768px) {
+            .features-grid { grid-template-columns: 1fr; }
+            .product-card img { width: 100%; max-width: 350px; }
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 15px;
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+        .feature-item:hover { border-color: var(--sonalika-red); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .feature-item img { width: 100%; height: 220px; object-fit: contain; border-radius: 8px; }
+        .feature-item h3 { font-family: 'Oswald'; color: var(--sonalika-red); margin-top: 15px; }
+
+        /* 4. Complete Detailed Table */
+        .specs-box {
+            max-width: 950px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+        .specs-box h2 { font-family: 'Oswald'; text-align: center; border-bottom: 2px solid var(--sonalika-red); padding-bottom: 10px; margin-bottom: 30px; }
+        
+        table { width: 100%; border-collapse: collapse; background: #fff; }
+        th { background: #333; color: #fff; padding: 18px; text-align: left; font-family: 'Oswald'; }
+        td { padding: 15px; border-bottom: 1px solid #eee; font-size: 1.1rem; }
+        .label { font-weight: bold; color: #666; width: 45%; }
+
+        .btn-red {
+            background-color: var(--sonalika-red);
+            color: #fff;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div style="padding: 15px;"><a href="index.html" style="color: #666; text-decoration: none; font-weight: bold;">← BACK TO RANGE</a></div>
+
+    <section class="header-section">
+        <h1>MAHARAJA DI 745 III</h1>
+        <p style="margin: 5px 0; color: #666; font-weight: bold;">बेहतरीन माइलेज और महाराजा जैसा आराम</p>
+    </section>
+
+    <!-- Main Card - Image 400px + Side Text -->
+    <div class="product-card">
+        <img src="maharaja.png" alt="Sonalika Maharaja DI 745 Main">
+        <div class="product-info">
+            <h2>Sonalika DI 745 III Maharaja</h2>
+            <p>सोनालिका महाराजा DI 745 III एक 50 HP श्रेणी का ट्रैक्टर है, जो अपने दमदार 3065 CC इंजन और शानदार फीचर्स जैसे 5G हाइड्रोलिक्स के लिए जाना जाता है। यह भारतीय किसानों की पहली पसंद है।</p>
+            <a href="book2.html" class="btn-red">BOOK NOW / अभी बुक करें</a>
+        </div>
+    </div>
+
+    <!-- 3-Column Features Section -->
+    <h2 style="text-align: center; font-family: 'Oswald'; color: var(--sonalika-red); margin-top: 60px;">📋 प्रमुख फीचर्स (Key Features)</h2>
+    <div class="features-grid">
+        <div class="feature-item">
+            <img src="engin.png" alt="Engine">
+            <h3>दमदार 3 सिलेंडर इंजन</h3>
+            <p>3065 CC का शक्तिशाली इंजन जो दे बेहतर माइलेज।</p>
+        </div>
+        <div class="feature-item">
+            <img src="argo-steering-1630157590.png" alt="Steering">
+            <h3>आरामदायक पावर स्टीयरिंग</h3>
+            <p>बिना थकान के घंटों काम करने की आज़ादी।</p>
+        </div>
+        <div class="feature-item">
+            <img src="rseat.png" alt="Seat">
+            <h3>Ergonomic Seat</h3>
+            <p>एडजस्टेबल सीट जो दे महाराजा जैसा आराम।</p>
+        </div>
+        <div class="feature-item">
+            <img src="finger-touch-control-1630157623.png" alt="Lift Control">
+            <h3>5G Lift Control</h3>
+            <p>5G lift finger touch control तकनीक।</p>
+        </div>
+        <div class="feature-item">
+            <img src="lift.png" alt="Lifting">
+            <h3>2000 KG लिफ्टिंग क्षमता</h3>
+            <p>भारी इम्प्लीमेंट्स को आसानी से उठाने के लिए।</p>
+        </div>
+        <div class="feature-item">
+            <img src="bumper.png" alt="Bumper">
+            <h3>Heavy Bumper</h3>
+            <p>High weight strong Metal Bumper सुरक्षा के लिए।</p>
+        </div>
+    </div>
+
+    <!-- Full Tech Specs Table - NO DETAILS CUT -->
+    <div class="specs-box">
+        <h2>🛠️ तकनीकी विशिष्टता (FULL SPECIFICATIONS)</h2>
+        <table>
+            <thead>
+                <tr><th colspan="2">TECHNICAL SPECIFICATIONS</th></tr>
+            </thead>
+            <tbody>
+                <tr><td class="label">Horse Power (HP)</td><td>50 HP Category</td></tr>
+                <tr><td class="label">इंजन (Engine)</td><td>3 Cylinder, 3065 CC</td></tr>
+                <tr><td class="label">अधिकतम टॉर्क (Torque)</td><td>205 Nm</td></tr>
+                <tr><td class="label">इंजन प्रकार (Type)</td><td>4-स्ट्रोक, वाटर कूल्ड, डायरेक्ट इंजेक्शन</td></tr>
+                <tr><td class="label">गियरबॉक्स (Gearbox)</td><td>8 Forward + 2 Reverse</td></tr>
+                <tr><td class="label">क्लच प्रकार (Clutch)</td><td>Dual / Independent Clutch Option</td></tr>
+                <tr><td class="label">पी.टी.ओ. (PTO) पावर</td><td>43.1 HP</td></tr>
+                <tr><td class="label">पी.टी.ओ. आरपीएम</td><td>540 RPM</td></tr>
+                <tr><td class="label">लिफ्टिंग क्षमता (Lift)</td><td>2000 Kg</td></tr>
+                <tr><td class="label">ब्रेक टाइप (Brakes)</td><td>Oil Immersed Brakes (OIB)</td></tr>
+                <tr><td class="label">स्टीयरिंग (Steering)</td><td>Power Steering / Manual (Optional)</td></tr>
+                <tr><td class="label">टायर साइज (Front)</td><td>6.5 x 16</td></tr>
+                <tr><td class="label">टायर साइज (Rear)</td><td>14.9 x 28</td></tr>
+                <tr><td class="label">वारंटी (Warranty)</td><td>5 Years or 5000 Hours</td></tr>
+                <tr><td class="label">विकल्प (Options)</td><td>2WD/4WD both available</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
